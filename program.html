@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FITNESS WEBSITE</title>
+    <link rel="stylesheet" href="css/fitness.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Dokdo&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Momo+Signature&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="nav-logo">
+            <div class="blink-overlay"> <img src="images/fitness logo.png" alt=""></div>
+
+        </div>
+        <div class="navbar">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="program.html">Programs</a></li>
+                <li><a href="tracking.html">Tracking</a></li>
+                <li><a href="subscription.html">Subscriptions</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="search-box">
+
+                <input type="text" id="searchInput" placeholder="Search programs">
+                <span class="icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+            </div>
+        </div>
+
+        <div class="top-menu">
+            <div class="dropdown">
+                <button onclick="myFunction()" class="dropbtn">
+                    <img src="images/homelogo.jpeg" alt="">
+                </button>
+
+                <div id="myDropdown" class="dropdown-content">
+                    <h3>My Accounts</h3>
+                    <hr>
+                    <a href="personal.html">Personal Information</a>
+                    <a href="order.html">My Program</a>
+                    <a href="password.html">Password Manager </a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+
+            <div class="top-heart">
+                <a href="heart.html"><i class="fa-regular fa-heart"></i></a>
+            </div>
+
+            <div class="top-bell">
+
+                <button id="openPopupBtns"> <i class="fa-regular fa-bell"></i></button>
+
+                <div id="popupOverlayinfo" class="popup-overlayinfo">
+                    <div class="popup-contentinfo">
+                        <h2>Program Notification Messages</h2>
+                        <p>1.New program Available.
+                            <br>New program Alert! <br>
+                            Advanced fitneswellness Techniques is now live.Start the latest in worldwide and user flows
+                            today.
+                        </p>
+                        <span class="close-btns" id="closePopupBtns">&times;</span>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </header>
+    <br>
+
+    <section class="progarm-conatiner">
+        <div class="program-item">
+            <div class="filter-container">
+                <button id="filterBtn">Filter categories</button>
+            <br>
+                <!-- Image initially visible -->
+                <img id="bottomImage" src="images/program14.jpeg" alt="Sample Image">
+            
+                <!-- Radio button groups hidden initially -->
+                <div class="radio-groups" id="radioGroups">
+                    <div class="checkbox-group">
+                        <h3>Types of Program</h3>
+                            <label class="checkbox-label"><input type="checkbox"><span style="padding-right: 60%; width: 100%;">Weight Loss</span></label>
+                            <label class="checkbox-label"><input type="checkbox"><span style="padding-right: 60%; width: 100%;">Muscle gain</span></label>
+                            <label class="checkbox-label"><input type="checkbox"> <span style="padding-right: 60%; width: 100%;">Flexibility Mindfulness</span></label>
+                            <label class="checkbox-label"><input type="checkbox"> <span style="padding-right: 60%; width: 100%;">Endurance</span></label>
+                            <label class="checkbox-label"><input type="checkbox"> <span style="padding-right: 60%; width: 100%;">General fitness</span></label>
+                            <label class="checkbox-label"><input type="checkbox"> <span style="padding-right: 60%; width: 100%;">Strength training</span></label>
+                          </div>
+                   
+                    <div class="checkbox-group">
+                        <h3>Progran Type</h3>
+                        <label class="checkbox-label"><input type="radio" name="group1"> <span style="padding-right: 60%; width: 100%;">Daily workouts</span></label>
+                        <label class="checkbox-label"><input type="radio" name="group1"> <span style="padding-right: 60%; width: 100%;">Personal Trainings</span></label>  
+                        <label class="checkbox-label"><input type="radio" name="group1"> <span style="padding-right: 60%; width: 100%;">Corporate wellness</span></label> 
+                        <label class="checkbox-label"><input type="radio" name="group1"> <span style="padding-right: 60%; width: 100%;">Video Based session</span></label> 
+                        <label class="checkbox-label"><input type="radio" name="group1"> <span style="padding-right: 60%; width: 100%;">Home Workouts</span></label> 
+                    </div>
+                    <div class="checkbox-group">
+                        <h3>Duration</h3>
+                        <label class="checkbox-label"><input type="radio" name="group1"> <span style="padding-right: 60%; width: 100%;">7Days</span></label>
+                        <label class="checkbox-label"><input type="radio" name="group1"> <span style="padding-right: 60%; width: 100%;">14 days</span></label>  
+                        <label class="checkbox-label"><input type="radio" name="group1"> <span style="padding-right: 60%; width: 100%;">30days</span></label> 
+                        <label class="checkbox-label"><input type="radio" name="group1"> <span style="padding-right: 60%; width: 100%;">3Month</span></label> 
+                        <label class="checkbox-label"><input type="radio" name="group1"> <span style="padding-right: 60%; width: 100%;">Ongoing</span></label> 
+                    </div>
+                    <div class="checkbox-group">
+                        <h3>Subscription</h3>
+                            <label class="checkbox-label"><input type="checkbox"><span style="padding-right: 60%; width: 100%;">Basic Plan</span></label>
+                            <label class="checkbox-label"><input type="checkbox"><span style="padding-right: 60%; width: 100%;">Premium Plan</span></label>
+                            <label class="checkbox-label"><input type="checkbox"> <span style="padding-right: 60%; width: 100%;">Standard plan</span></label>
+                           
+                          </div>
+                          <button class="submit-btn">Submit</button>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="program-item1">
+            <div class="pro-item">
+                <img src="images/PROGRAM5.jpeg" alt="">
+                <h2>HIIT Fitness</h2>
+                <p>6 weeks</p>
+                <h3>Daily 1 hour Sesson</h3>
+                <p class="popular-para">Trainer: Thompson</p>
+                <p class="popular-para">Rupees: 2500/Month</p>
+                <a href="subscription.html" class="start-now">Subscribe</a>
+                <div class="popular-abs">
+                    <i class="fa-solid fa-heart" onclick="toggleHeart(this)"></i>
+                </div>
+            </div>
+            <div class="pro-item">
+                <img src="images/program6.jpeg" alt="">
+                <h2>HIIT Fitness</h2>
+                <p>6 weeks</p>
+                <h3>Daily 1 hour Sesson</h3>
+                <p class="popular-para">Trainer: Thompson</p>
+                <p class="popular-para">Rupees: 2500/Month</p>
+                <a href="subscription.html" class="start-now">Subscribe</a>
+                <div class="popular-abs">
+                    <i class="fa-solid fa-heart" onclick="toggleHeart(this)"></i>
+                </div>
+            </div>
+            <div class="pro-item">
+                <img src="images/program7.jpeg" alt="">
+                <h2>HIIT Fitness</h2>
+                <p>6 weeks</p>
+                <h3>Daily 1 hour Sesson</h3>
+                <p class="popular-para">Trainer: Thompson</p>
+                <p class="popular-para">Rupees: 2500/Month</p>
+                <a href="subscription.html" class="start-now">Subscribe</a>
+                <div class="popular-abs">
+                    <i class="fa-solid fa-heart" onclick="toggleHeart(this)"></i>
+                </div>
+            </div>
+            <div class="pro-item">
+                <img src="images/program8.jpeg" alt="">
+                <h2>HIIT Fitness</h2>
+                <p>6 weeks</p>
+                <h3>Daily 1 hour Sesson</h3>
+                <p class="popular-para">Trainer: Thompson</p>
+                <p class="popular-para">Rupees: 2500/Month</p>
+                <a href="subscription.html" class="start-now">Subscribe</a>
+                <div class="popular-abs">
+                    <i class="fa-solid fa-heart" onclick="toggleHeart(this)"></i>
+                </div>
+            </div>
+            <div class="pro-item">
+                <img src="images/program9.jpeg" alt="">
+                <h2>HIIT Fitness</h2>
+                <p>6 weeks</p>
+                <h3>Daily 1 hour Sesson</h3>
+                <p class="popular-para">Trainer: Thompson</p>
+                <p class="popular-para">Rupees: 2500/Month</p>
+                <a href="subscription.html" class="start-now">Subscribe</a>
+                <div class="popular-abs">
+                    <i class="fa-solid fa-heart" onclick="toggleHeart(this)"></i>
+                </div>
+            </div>
+            <div class="pro-item">
+                <img src="images/program10.jpeg" alt="">
+                <h2>HIIT Fitness</h2>
+                <p>6 weeks</p>
+                <h3>Daily 1 hour Sesson</h3>
+                <p class="popular-para">Trainer: Thompson</p>
+                <p class="popular-para">Rupees: 2500/Month</p>
+                <a href="subscription.html" class="start-now">Subscribe</a>
+                <div class="popular-abs">
+                    <i class="fa-solid fa-heart" onclick="toggleHeart(this)"></i>
+                </div>
+            </div>
+            <div class="pro-item">
+                <img src="images/program11.jpeg" alt="">
+                <h2>HIIT Fitness</h2>
+                <p>6 weeks</p>
+                <h3>Daily 1 hour Sesson</h3>
+                <p class="popular-para">Trainer: Thompson</p>
+                <p class="popular-para">Rupees: 2500/Month</p>
+                <a href="subscription.html" class="start-now">Subscribe</a>
+                <div class="popular-abs">
+                    <i class="fa-solid fa-heart" onclick="toggleHeart(this)"></i>
+                </div>
+            </div>
+            <div class="pro-item">
+                <img src="images/program12.jpeg" alt="">
+                <h2>HIIT Fitness</h2>
+                <p>6 weeks</p>
+                <h3>Daily 1 hour Sesson</h3>
+                <p class="popular-para">Trainer: Thompson</p>
+                <p class="popular-para">Rupees: 2500/Month</p>
+                <a href="subscription.html" class="start-now">Subscribe</a>
+                <div class="popular-abs">
+                    <i class="fa-solid fa-heart" onclick="toggleHeart(this)"></i>
+                </div>
+            </div>
+            <div class="pro-item">
+                <img src="images/program13.jpeg" alt="">
+                <h2>HIIT Fitness</h2>
+                <p>6 weeks</p>
+                <h3>Daily 1 hour Sesson</h3>
+                <p class="popular-para">Trainer: Thompson</p>
+                <p class="popular-para">Rupees: 2500/Month</p>
+                <a href="subscription.html" class="start-now">Subscribe</a>
+                <div class="popular-abs">
+                    <i class="fa-solid fa-heart" onclick="toggleHeart(this)"></i>
+                </div>
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+    <br>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-item">
+          <div class="nav-logo">
+            <div class="blink-overlay"> <img src="images/fitness logo.png" alt=""></div>
+  
+          </div>
+        </div>
+        <div class="footer-item">
+          <ul>
+            <h2>About Us</h2>
+            <li>Who We Are</li>
+            <li>Our Mission</li>
+            <li>How It Works</li>
+            <li>Success</li>
+            <li>Courses</li>
+          </ul>
+        </div>
+        <div class="footer-item">
+          <ul>
+            <h2>Quick Links</h2>
+            <li>Browse</li>
+            <li>Packages</li>
+            <li>Categories</li>
+            <li>Support</li>
+            <li>Blog</li>
+          </ul>
+        </div>
+        <div class="footer-item">
+          <ul>
+            <h2>Feature</h2>
+            <li>HIIT</li>
+            <li>Strength Yoga</li>
+            <li>Cardio</li>
+            <li>Cycling</li>
+        </div>
+  
+        <div class="footer-item">
+          <ul>
+            <h2>Contact & Social</h2>
+            <li>123 salk Street, Chennai, TN</li>
+            <li>+91-7867980-688</li>
+            <li>Fitness@Fitnesscenter.com</li>
+  
+          </ul>
+        </div>
+        <div class="footer-item">
+          <img src="images/footlogo.JPG" alt="">
+          <div class="foot-items">
+            <h2>Follow Us On:</h2>
+            <div class="foot-icon">
+              <div class="foot-info"><i class="fa-brands fa-youtube"></i></div>
+              <div class="foot-info"><i class="fa-brands fa-google"></i></div>
+              <div class="foot-info"><i class="fa-brands fa-facebook"></i></div>
+              <div class="foot-info"><i class="fa-brands fa-square-twitter"></i></div>
+            </div>
+          </div>
+        </div>
+  
+      </div>
+  
+      <div class="foot-item">
+        <p>© 2025 Fitness center. All Rights reserved</p>
+        <h3>Terms & conditions | Privacy Policy</h3>
+      </div>
+  
+  
+    </footer>
+  
+  
+    <script src="script/fitness.js"></script>
+
+</body>
+
+</html>

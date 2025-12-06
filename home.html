@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FITNESS WEBSITE</title>
+  <link rel="stylesheet" href="css/fitness.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Dokdo&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Momo+Signature&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="nav-logo">
+      <div class="blink-overlay"> <img src="images/fitness logo.png" alt=""></div>
+
+    </div>
+    <div class="navbar">
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="program.html">Programs</a></li>
+        <li><a href="tracking.html">Tracking</a></li>
+        <li><a href="subscription.html">Subscriptions</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="search-box">
+
+        <input type="text" id="searchInput" placeholder="Search programs">
+        <span class="icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+      </div>
+    </div>
+
+    <div class="top-menu">
+      <div class="dropdown">
+        <button onclick="myFunction()" class="dropbtn">
+          <img src="images/homelogo.jpeg" alt="">
+        </button>
+
+        <div id="myDropdown" class="dropdown-content">
+          <h3>My Accounts</h3>
+          <hr>
+          <a href="personal.html">Personal Information</a>
+          <a href="order.html">My Program</a>
+          <a href="password.html">Password Manager </a>
+          <a href="logout.html">Logout</a>
+        </div>
+      </div>
+
+      <div class="top-heart">
+        <a href="heart.html"><i class="fa-regular fa-heart"></i></a>
+      </div>
+
+      <div class="top-bell">
+
+        <button id="openPopupBtns"> <i class="fa-regular fa-bell"></i></button>
+
+        <div id="popupOverlayinfo" class="popup-overlayinfo">
+          <div class="popup-contentinfo">
+            <h2>Program Notification Messages</h2>
+            <p>1.New program Available.
+              <br>New program Alert! <br>
+              Advanced fitneswellness Techniques is now live.Start the latest in worldwide and user flows today.
+            </p>
+            <span class="close-btns" id="closePopupBtns">&times;</span>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </header>
+  <br>
+  <section class="home-bg">
+    <img src="images/home.JPG" alt="">
+  </section>
+  <br>
+  <section class="choose">
+    <h1>Why Choose Us</h1>
+    <div class="choose-container">
+      <div class="choose-item">
+        <img src="images/img2.JPG" alt="">
+        <h3>Expert Trainers</h3>
+      </div>
+      <div class="choose-item">
+        <img src="images/choose1.JPG" alt="">
+        <h3>Flexible Options</h3>
+      </div>
+      <div class="choose-item">
+        <img src="images/choose2.JPG" alt="">
+        <h3>Cutting-EdgeTracking</h3>
+      </div>
+      <div class="choose-item">
+        <img src="images/choose3.JPG" alt="">
+        <h3>Community Support</h3>
+      </div>
+    </div>
+  </section>
+  <br>
+  <section class="about">
+    <div class="abt-container">
+      <div class="abt-item">
+        <img src="images/abt.JPG" alt="">
+      </div>
+      <div class="abt-item">
+        <h1>About Us</h1>
+        <p>We're passinate about helping become the strongest version
+          of yourself with certified trainers science-backed programs and a community
+          that motivates you every step of the way we amke fitness simple accessible and
+          effective - for everyone.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <br>
+  <section class="popular">
+    <h1>Popular Programs</h1>
+    <div class="popular-container">
+      <div class="popular-item">
+        <h2>Yoga Beginners</h2>
+        <p>6 weeks</p>
+        <img src="images/program1.JPG" alt="">
+        <h3>Improve Flexibility</h3>
+        <p class="popular-para">Trainer: Thompson</p>
+        <p class="popular-para">Rupees: 2500/Month</p>
+        <a href="" class="start-now">Strat now</a>
+        <div class="popular-abs">
+          <i class="fa-solid fa-heart" onclick="toggleHeart(this)"></i>
+        </div>
+      </div>
+
+      <div class="popular-item">
+        <h2>HIIT & Cross fit</h2>
+        <p>6 weeks</p>
+        <img src="images/program2.JPG" alt="">
+        <h3>Improve Flexibility</h3>
+        <p class="popular-para">Trainer: Thompson</p>
+        <p class="popular-para">Rupees: 2500/Month</p>
+        <a href="" class="start-now">Strat now</a>
+        <div class="popular-abs">
+          <i class="fa-solid fa-heart" onclick="toggleHeart(this)"></i>
+        </div>
+      </div>
+
+      <div class="popular-item">
+        <h2>Nutrition for beginners</h2>
+        <p>6 weeks</p>
+        <img src="images/program3.JPG" alt="">
+        <h3>Improve Flexibility</h3>
+        <p class="popular-para">Trainer: Thompson</p>
+        <p class="popular-para">Rupees: 2500/Month</p>
+        <a href="" class="start-now">Strat now</a>
+        <div class="popular-abs">
+          <i class="fa-solid fa-heart" onclick="toggleHeart(this)"></i>
+        </div>
+      </div>
+
+      <div class="popular-item">
+        <h2>Cardio</h2>
+        <p>6 weeks</p>
+        <img src="images/program4.JPG" alt="">
+        <h3>Improve Flexibility</h3>
+        <p class="popular-para">Trainer: Thompson</p>
+        <p class="popular-para">Rupees: 2500/Month</p>
+        <a href="" class="start-now">Strat now</a>
+        <div class="popular-abs">
+          <i class="fa-solid fa-heart" onclick="toggleHeart(this)"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <br>
+  <section class="subs">
+    <h1>Subscription</h1>
+    <div class="subs-container">
+      <div class="subs-item">
+        <h2>Basic Plan</h2>
+        <p>$7/Mon</p>
+
+        <p class="trail">No Free Trail</p>
+        <div>
+          <ul class="fa-iconitems">
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <p>Limited Access</p>
+            </li>
+
+            <li>
+              <i class="fa-solid fa-xmark"></i>
+              <p class="subs-info">Group Challenges</p>
+            </li>
+
+            <li>
+              <i class="fa-solid fa-xmark"></i>
+              <p class="subs-info">All Resources</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-xmark"></i>
+              <p class="subs-info">Nutrition tracking</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-xmark"></i>
+              <p class="subs-info">Trainer support</p>
+
+            </li>
+          </ul>
+        </div>
+
+        <div class="subs-content">
+          <a href="#" class="subs-btn">Subscribe Now</a>
+          <a href="#" class="subs-btn1">View Result</a>
+        </div>
+      </div>
+
+      <div class="subs-item">
+        <h2>Premium Plan</h2>
+        <p style="color: #3291B6;">$39/Mon</p>
+
+        <p class="trail" style="background-color: #3291B6;">24 Days Free Trail</p>
+        <div>
+          <ul class="fa-iconitems">
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <p>Access advanced workouts</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <p>Group challenges</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <p>All Resources</p>
+            </li>
+
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <p>Nutition tracking</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <p>Trainer support</p>
+            </li>
+
+          </ul>
+        </div>
+        <div class="subs-content">
+          <a href="#" class="subs-btn">Subscribe Now</a>
+          <a href="#" class="subs-btn1">View Result</a>
+        </div>
+      </div>
+
+
+      <div class="subs-item">
+        <h2>Standard Plan</h2>
+        <p style="color: #FF3B30;">$19/Mon</p>
+
+        <p class="trail" style="background-color: #FF3B30;">24 Days Free Trail</p>
+        <div>
+          <ul class="fa-iconitems">
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <p>Access advanced workouts</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <p>Group challenges</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-xmark"></i>
+              <p class="subs-info">All Resources</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-xmark"></i>
+              <p class="subs-info">Nutrition tracking</p>
+            </li>
+            <li>
+              <i class="fa-solid fa-xmark"></i>
+              <p class="subs-info">Trainer support</p>
+
+            </li>
+          </ul>
+        </div>
+
+        <div class="subs-content">
+          <a href="#" class="subs-btn">Subscribe Now</a>
+          <a href="#" class="subs-btn1">View Result</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <br>
+
+  <section class="our-trainer">
+    <h1>Our Trainers</h1>
+    <div class="trainer-container">
+      <div class="trainer-item">
+        <img src="images/tainer1.JPG" alt="">
+        <h3 class="trainer-para">Emma Thomson</h3>
+        <p class="train-para">Speciality: Nutrition & Weight Loss</p>
+        <p class="train-para">Certifications: ACE Certified Specialist</p>
+        <p class="train-para">Experience: 7 years in nutrition + training</p>
+      </div>
+      <div class="trainer-item">
+        <img src="images/trainer2.JPG" alt="">
+        <h3 class="trainer-para">John Carter</h3>
+        <p class="train-para">Speciality: Yoga & Mindfulness</p>
+        <p class="train-para">Certifications: Yoga Alliance RYT-100</p>
+        <p class="train-para">Experience: 6 years in holistic wellness</p>
+      </div>
+      <div class="trainer-item">
+        <img src="images/trainer3.JPG" alt="">
+        <h3 class="trainer-para">Sophiya Mart</h3>
+        <p class="train-para">Speciality: Nutrition & Weight Loss</p>
+        <p class="train-para">Certifications: ACE Certified Specialist</p>
+        <p class="train-para">Experience: 7 years in nutrition + training</p>
+      </div>
+      <div class="trainer-item">
+        <img src="images/trainer4.JPG" alt="">
+        <h3 class="trainer-para">Divya Thomson</h3>
+        <p class="train-para">Speciality: HIIT & Cross fit</p>
+        <p class="train-para">Certifications: Cross fit level 2 coach</p>
+        <p class="train-para">Experience: 10 years in functional fitness</p>
+      </div>
+    </div>
+  </section>
+
+  <br>
+  <section class="faq">
+    <h1>Frequently Asked Questions (FAQ)</h1>
+
+    <div class="question-container">
+      <div class="question-item">
+        <h2>1. Do I need to be fit before joining?</h2>
+        <p>Not at All! Our programs are designed for all levels - from beginners to advanced athletes. <br>
+          Trainer adjust workouts based on your ability.
+        </p>
+      </div>
+      <div class="question-item">
+        <h2>2. What types of classes do you offer?</h2>
+        <p>We offer a wide range: HIIT, Strength Training Yoga,Pilates,CrossFit, Spin, Zumba, Boxing <br>
+          and more.</p>
+      </div>
+      <div class="question-item">
+        <h2>3. Can I try a class before commiting?</h2>
+        <p>Yes! We offer a free trail class so you can experience our workouts before singing up.</p>
+      </div>
+      <div class="question-item">
+        <h2>4. What equpment do I need for online classes?</h2>
+        <p>Most classes require just a mat and comfortable workout gear. Some trength classes may <br>
+          recommend dumbbells or resistance bands.</p>
+      </div>
+    </div>
+  </section>
+
+  <br>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-item">
+        <div class="nav-logo">
+          <div class="blink-overlay"> <img src="images/fitness logo.png" alt=""></div>
+
+        </div>
+      </div>
+      <div class="footer-item">
+        <ul>
+          <h2>About Us</h2>
+          <li>Who We Are</li>
+          <li>Our Mission</li>
+          <li>How It Works</li>
+          <li>Success</li>
+          <li>Courses</li>
+        </ul>
+      </div>
+      <div class="footer-item">
+        <ul>
+          <h2>Quick Links</h2>
+          <li>Browse</li>
+          <li>Packages</li>
+          <li>Categories</li>
+          <li>Support</li>
+          <li>Blog</li>
+        </ul>
+      </div>
+      <div class="footer-item">
+        <ul>
+          <h2>Feature</h2>
+          <li>HIIT</li>
+          <li>Strength Yoga</li>
+          <li>Cardio</li>
+          <li>Cycling</li>
+      </div>
+
+      <div class="footer-item">
+        <ul>
+          <h2>Contact & Social</h2>
+          <li>123 salk Street, Chennai, TN</li>
+          <li>+91-7867980-688</li>
+          <li>Fitness@Fitnesscenter.com</li>
+
+        </ul>
+      </div>
+      <div class="footer-item">
+        <img src="images/footlogo.JPG" alt="">
+        <div class="foot-items">
+          <h2>Follow Us On:</h2>
+          <div class="foot-icon">
+            <div class="foot-info"><i class="fa-brands fa-youtube"></i></div>
+            <div class="foot-info"><i class="fa-brands fa-google"></i></div>
+            <div class="foot-info"><i class="fa-brands fa-facebook"></i></div>
+            <div class="foot-info"><i class="fa-brands fa-square-twitter"></i></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="foot-item">
+      <p>© 2025 Fitness center. All Rights reserved</p>
+      <h3>Terms & conditions | Privacy Policy</h3>
+    </div>
+
+
+  </footer>
+
+
+
+  <script src="script/fitness.js"></script>
+
+</body>
+
+</html>
